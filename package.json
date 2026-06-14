@@ -1,0 +1,18 @@
+{
+  "name": "@missionos/agent-kit",
+  "version": "1.0.0",
+  "description": "Kit C. — Proof-of-Skill Lead. Verifies declared skills against actual evidence (CV, portfolio, GitHub, certifications).",
+  "author": "Oppdrag <team@oppdrag.tech>",
+  "license": "UNLICENSED",
+  "private": false,
+  "keywords": ["ai-agent", "missionos", "oppdrag", "proof-of-skill", "llm"],
+  "homepage": "https://oppdrag.tech/missionos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForOppdrag/missionos-agent-kit"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "peerDependencies": { "typescript": ">=5.0" }
+}
